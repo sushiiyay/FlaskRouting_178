@@ -1,3 +1,3 @@
-functio sayHello() {
+function sayHello() {
    alert("Hello World")
 }
